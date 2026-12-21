@@ -116,17 +116,6 @@ Rebuild and run. The Settings tab shows the license state, and the engine report
 
 [Contact us](wa.me/+19162702374) with the id you will ship. 
 
-### License capabilities (Recognition + Liveness)
-
-| Capability | Meaning |
-| ---------- | ------- |
-| **Recognition** | Detection, attributes, quality, templates, 1:1 similarity, and 1:N identification |
-| **Liveness** | Passive anti-spoofing on camera frames and stills |
 
 ## Contact
 
-<div align="left">
-<a target="_blank" href="mailto:info@miniai.live"><img src="https://img.shields.io/badge/email-info@faceplugin.com-blue.svg?logo=gmail" alt="miniai.live"></a>&emsp;
-<a target="_blank" href="https://t.me/assam38"><img src="https://img.shields.io/badge/telegram-@FacePluginSupport-blue.svg?logo=telegram" alt="Telegram @assam38"></a>&emsp;
-<a target="_blank" href="https://wa.me/+19162702374"><img src="https://img.shields.io/badge/whatsapp-faceplugin-blue.svg?logo=whatsapp" alt="miniai.live"></a>
-</div>
