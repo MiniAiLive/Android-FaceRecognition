@@ -16,12 +16,32 @@ Feel free to use our MiniAI Face Recognition Android SDK."
 
 <br>
 ## All-in-One-Face SDK
-<img width="1080" height="2340" alt="Screenshot_20261221_185843_MiniAiLive Face" src="https://github.com/user-attachments/assets/ee02e695-b984-4b52-b0e8-e96b4da060c8" />
-<img width="1080" height="2340" alt="Screenshot_20261221_190824_MiniAiLive Face" src="https://github.com/user-attachments/assets/1f26d64d-c00b-4fda-9a90-b7bf3c5b58a8" />
-<img width="1080" height="2340" alt="Screenshot_20261221_191128_MiniAiLive Face" src="https://github.com/user-attachments/assets/b21cca5c-26e3-4ffd-8fdc-fcbd90b1f337" />
-<img width="1080" height="2340" alt="Screenshot_20261221_191238_MiniAiLive Face" src="https://github.com/user-attachments/assets/d2e8c193-ed92-4bb2-af9a-3ca2b31305b0" />
-<img width="1080" height="2340" alt="Screenshot_20261221_191327_MiniAiLive Face" src="https://github.com/user-attachments/assets/d1ff262c-c1e2-40c1-b293-e7956efcfaac" />
-<img width="852" height="1846" alt="Liveness Check with Live Person Result" src="https://github.com/user-attachments/assets/61e5c784-2f92-454e-aea0-1cf84898c4df" />
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://github.com/user-attachments/assets/ee02e695-b984-4b52-b0e8-9e86b4da060c" alt="MiniAiLive Face screenshot 1" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="https://github.com/user-attachments/assets/1f26d64d-c00b-4fda-9a90-b7bf3c5b58a8" alt="MiniAiLive Face screenshot 2" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="https://github.com/user-attachments/assets/b21cca5c-26e3-4ffd-8fdc-fcbd90b1f337" alt="MiniAiLive Face screenshot 3" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://github.com/user-attachments/assets/d2e8c193-ed92-4bb2-af9a-3ca2b31305b0" alt="MiniAiLive Face screenshot 4" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="https://github.com/user-attachments/assets/d1ff262c-c1e2-40c1-b293-e7956efcfaac" alt="MiniAiLive Face screenshot 5" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="https://github.com/user-attachments/assets/61e5c784-2f92-454e-aea0-1cf84898c4df" alt="Liveness check with live person result" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 https://github.com/MiniAiLive/MiniAI-Face-Recognition-AndroidSDK/assets/153516004/85a939ed-a607-478b-b48a-80b8582c37b6
 
