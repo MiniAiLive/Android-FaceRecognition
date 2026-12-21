@@ -15,7 +15,9 @@ Feel free to use our MiniAI Face Recognition Android SDK."
 ## Latest APK Donwload [Here](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=sharing)
 
 <br>
-## All-in-One-Face SDK
+
+## All-In-One-FaceSDK
+
 <div align="center">
   <table>
     <tr>
