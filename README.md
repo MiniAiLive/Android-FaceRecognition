@@ -79,11 +79,14 @@ Use this packaged AAR. The five face models (detection, landmarks, attributes, r
 ### Screenshots
 
 <p align="center">
-<img src="" width="240" alt="Face Recognition — live 1:N identification with liveness"/>
+<img src="<img width="1080" height="2340" alt="Screenshot_20261221_204029_MiniAiLive Face" src="https://github.com/user-attachments/assets/ea80ef1a-5522-427c-9d7a-5bf9082daa88" />
+" width="240" alt="Face Recognition — live 1:N identification with liveness"/>
 &nbsp;
-<img src="" width="240" alt="Face Recognition — enroll people with the guided capture coach"/>
+<img src="<img width="1080" height="2340" alt="Screenshot_20261221_204525_MiniAiLive Face" src="https://github.com/user-attachments/assets/291be222-33c3-400a-b6c4-226232de0a9f" />
+" width="240" alt="Face Recognition — enroll people with the guided capture coach"/>
 &nbsp;
-<img src="" width="240" alt="Face Recognition — face attributes, quality and landmarks from a photo"/>
+<img src="<img width="1080" height="2340" alt="Screenshot_20261221_204613_MiniAiLive Face" src="https://github.com/user-attachments/assets/e41dc7c3-4498-4cd9-9e53-43e3ffbf19ca" />
+" width="240" alt="Face Recognition — face attributes, quality and landmarks from a photo"/>
 </p>
 
 <p align="center">
