@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder hero artwork. Replace with your image: delete this file and add hero_image.png / .jpg / .webp. It is shown center-cropped in a 208dp tall card. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp" android:height="208dp"
+    android:viewportWidth="360" android:viewportHeight="208">
+    <path android:fillColor="#FF0C1A3A" android:pathData="M0,0h360v208H0z" />
+    <path android:fillColor="#FF10255A" android:pathData="M180,0L360,0L360,208L250,208z" />
+    <path android:fillColor="#3338D6F5" android:pathData="M262,104m-92,0a92,92 0,1 0,184,0a92,92 0,1 0,-184,0" />
+    <path android:fillColor="#333D8BFF" android:pathData="M262,104m-70,0a70,70 0,1 0,140,0a70,70 0,1 0,-140,0" />
+    <path android:fillColor="#FF2B64C8" android:pathData="M232,52h60l14,16v52l-14,30l-30,14l-30,-14l-14,-30V68z" />
+    <path android:fillColor="#FF5AA8FF" android:pathData="M240,58h44l12,12v20H228V70z" />
+    <path android:fillColor="#FF173E8A" android:pathData="M240,96h14v6h-14zM270,96h14v6h-14zM255,128h14l-7,6z" />
+    <path android:strokeColor="#CCE6F4FF" android:strokeWidth="0.9" android:fillColor="#00000000"
+        android:pathData="M238,60L262,74L288,60M238,60L240,96L262,74L284,96L288,60M240,96L262,116L284,96M240,96L238,128L262,116L286,128L284,96M238,128L262,150L286,128M262,116L262,150" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M238,60m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M288,60m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M262,74m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M240,96m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M284,96m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M262,116m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M238,128m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M286,128m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M262,150m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0" />
+    <path android:fillColor="#4D5AA8FF" android:pathData="M30,40m-3,0a3,3 0,1 0,6,0a3,3 0,1 0,-6,0M90,22m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M140,60m-2.5,0a2.5,2.5 0,1 0,5,0a2.5,2.5 0,1 0,-5,0M60,80m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0M180,30m-2,0a2,2 0,1 0,4,0a2,2 0,1 0,-4,0" />
+</vector>

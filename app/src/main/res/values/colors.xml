@@ -1,38 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFFFFF</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Surfaces: deep navy, layered from darkest (background) to lightest (raised). -->
+    <color name="bg">#070B16</color>
+    <color name="bg_top">#0B1530</color>
+    <color name="surface">#0F1729</color>
+    <color name="surface_raised">#162038</color>
+    <color name="stroke">#22304F</color>
+    <color name="stroke_soft">#1A2540</color>
 
-    <color name="colorPrimary">#FF9800</color>
-    <color name="colorPrimaryDark">#212121</color>
-    <color name="colorAccent">#00BAF2</color>
-    <color name="placeholder_bg">#dddddd</color>
+    <!-- Brand -->
+    <color name="primary">#3D8BFF</color>
+    <color name="primary_dark">#1E5FD8</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent">#38D6F5</color>
+    <color name="primary_tint">#1F3D8BFF</color>
+    <color name="accent_tint">#1F38D6F5</color>
 
-    <color name="background">#121212</color>
-    <color name="colorLine">#333333</color>
+    <!-- Text -->
+    <color name="text">#F2F5FF</color>
+    <color name="text_secondary">#93A1C1</color>
+    <color name="text_muted">#5E6B8A</color>
 
-    <color name="skyBlue">#AFD5EC</color>
-    <color name="yellow">#F4F50A</color>
+    <!-- Status -->
+    <color name="success">#2DD58C</color>
+    <color name="success_tint">#262DD58C</color>
+    <color name="danger">#FF5A75</color>
+    <color name="danger_tint">#26FF5A75</color>
+    <color name="warning">#FFB547</color>
+    <color name="warning_tint">#26FFB547</color>
 
-    <color name="md_theme_dark_primary">#D0BCFF</color>
-
-    <color name="bottomNavigationTextColor">#B2B2B2</color>
-    <color name="bottomNavigationTintColor">#B2B2B2</color>
-    <color name="bottomNavigationSelectedColor">#FC4926</color>
-    <color name="statusBarColor">#000</color>
-    <color name="whiteBodyColor">#FCFCFC</color>
-    <color name="darkTextColor">#020000</color>
-    <color name="primaryTextColor">#25C0DE</color>
-    <color name="whiteTextColor">#fff</color>
-    <color name="frutorial_title">#4c4c4c</color>
-
-    <!--colors for light mode-->
-    <color name="contentBodyColor">#D0BCFF</color>
-    <color name="contentTextColor">#FC4926</color>
-    <color name="bottomNavigationBackground">#F7F7F7</color>
+    <color name="scrim">#99000000</color>
+    <color name="camera_dim">#B3050912</color>
 </resources>
