@@ -12,12 +12,16 @@ Feel free to use our MiniAI Face Recognition Android SDK."
 >
 > SDK is fully on-premise, processing all happens on hosting server and no data leaves server.
 ## Latest SDK Download [Here](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=sharing)
-## FaceRecognition APK
-<a href="https://play.google.com/store/apps/details?id=com.miniai.facerecognition&hl=en-HK" target="_blank">
-  <img alt="" src="https://user-images.githubusercontent.com/125717930/230804673-17c99e7d-6a21-4a64-8b9e-a465142da148.png" height=80/>
-</a>
+## Latest APK Donwload [Here](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=sharing)
 
 <br>
+## All-in-One-Face SDK
+<img width="1080" height="2340" alt="Screenshot_20261221_185843_MiniAiLive Face" src="https://github.com/user-attachments/assets/ee02e695-b984-4b52-b0e8-e96b4da060c8" />
+<img width="1080" height="2340" alt="Screenshot_20261221_190824_MiniAiLive Face" src="https://github.com/user-attachments/assets/1f26d64d-c00b-4fda-9a90-b7bf3c5b58a8" />
+<img width="1080" height="2340" alt="Screenshot_20261221_191128_MiniAiLive Face" src="https://github.com/user-attachments/assets/b21cca5c-26e3-4ffd-8fdc-fcbd90b1f337" />
+<img width="1080" height="2340" alt="Screenshot_20261221_191238_MiniAiLive Face" src="https://github.com/user-attachments/assets/d2e8c193-ed92-4bb2-af9a-3ca2b31305b0" />
+<img width="1080" height="2340" alt="Screenshot_20261221_191327_MiniAiLive Face" src="https://github.com/user-attachments/assets/d1ff262c-c1e2-40c1-b293-e7956efcfaac" />
+<img width="852" height="1846" alt="Liveness Check with Live Person Result" src="https://github.com/user-attachments/assets/61e5c784-2f92-454e-aea0-1cf84898c4df" />
 
 https://github.com/MiniAiLive/MiniAI-Face-Recognition-AndroidSDK/assets/153516004/85a939ed-a607-478b-b48a-80b8582c37b6
 
