@@ -87,8 +87,6 @@ Android-FaceRecognition/
 
 Place `facerecognitionsdk.aar` directly inside `libs/` — do not put it in a nested directory.
 
-According to the SDK package structure, the five face models (detection, landmarks, attributes, recognition, and liveness) are embedded in the AAR's assets. The Android package does not use the server deepfake model pack.
-
 ## Screenshots
 
 <div align="center">
@@ -152,6 +150,6 @@ For SDK downloads, licensing, technical questions, integration support, or busin
 
 - **Email:** `YOUR_SUPPORT_EMAIL@example.com` *(replace with your official support email)*
 - **WhatsApp:** [+1 916-270-2374](https://wa.me/19162702374)
-- **Telegram:** [YOUR_TELEGRAM_USERNAME_OR_LINK](https://t.me/YOUR_TELEGRAM_USERNAME)
+- **Telegram:** [Support](https://t.me/assam38)
 
-Please include your application ID, Android version, device model, SDK version, and a brief description of the issue when requesting technical support. Do not send license keys or other secrets in public GitHub issues.
+Please include your application ID, Android version, device model, SDK version, and a brief description of the issue when requesting technical support.
