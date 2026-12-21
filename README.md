@@ -45,8 +45,6 @@ Feel free to use our MiniAI Face Recognition Android SDK."
   </table>
 </div>
 
-https://github.com/MiniAiLive/MiniAI-Face-Recognition-AndroidSDK/assets/153516004/85a939ed-a607-478b-b48a-80b8582c37b6
-
 ## Request license
 Feel free to [Contact US](https://www.miniai.live/contact/) to get a trial License. We are 24/7 online on [WhatsApp](https://wa.me/+19162702374).
 
