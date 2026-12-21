@@ -1,72 +1,83 @@
-# MiniAiLive All-In-One-FaceSDK — Android (Fully On-Premise)
+# MiniAiLive All-in-One Face SDK for Android
+
+**Fully on-premise facial biometric SDK for Android.** The SDK brings together face recognition, face liveness detection, and face attribute analysis in one Android integration.
 
 ## Quick start
 
-- [ ] Download [Lastest Full Code SDK(Recommend)](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=drive_link)
-- [ ] Download [Lasest APK](https://drive.google.com/file/d/1HJw45X0aVMrEmvuD83EXqevyD3yM1UkU/view?usp=drive_link)
-- [ ] Open the folder in Android Studio and run `:app` on a **physical** phone
-- [ ] The demo shows a license key for `com.miniai.recognition.test`; [contact us](wa.me/+19162702374) for your own `applicationId`
+- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=drive_link).
+- [ ] Download the [Latest APK demo](https://drive.google.com/file/d/1HJw45X0aVMrEmvuD83EXqevyD3yM1UkU/view?usp=drive_link).
+- [ ] Open the project in Android Studio.
+- [ ] Connect a **physical Android device**, then build and run the `:app` configuration.
+- [ ] The demo includes a license key for the `com.miniai.recognition.test` application ID. Contact us to request a license for your own `applicationId`.
 
 ## Introduction
 
-# All-in-One Face SDK
+MiniAiLive All-in-One Face SDK is an AI-powered facial biometric solution that combines three core capabilities in a unified Android SDK:
 
-**All-in-One Face SDK** is a comprehensive AI-powered facial biometric solution that combines Face Recognition, Face Liveness Detection, and Face Attribute Analysis into a unified SDK.
+1. **Face Recognition** — facial detection, verification, identification, matching, and embedding extraction.
+2. **Face Liveness Detection** — analysis intended to help distinguish a live person from common presentation attacks.
+3. **Face Attribute Analysis** — facial attribute and image-quality analysis.
 
-## Core Capabilities
+The SDK is designed for developers building identity verification, authentication, access-control, digital-onboarding, and other facial biometric applications.
+
+## Core capabilities
 
 ### 1. Face Recognition
 
-Advanced facial recognition technology designed to identify and verify individuals using facial biometric information.
+Facial recognition capabilities for identifying and verifying individuals using facial biometric information.
 
-- **Face Detection:** Automatically detects and locates faces in images or video streams.
-- **1:1 Face Verification:** Compares two facial images to determine whether they belong to the same person.
-- **1:N Face Identification:** Searches a facial database to identify potential matches.
-- **Face Matching:** Calculates facial similarity scores between facial images.
+- **Face Detection:** Detects and locates faces in images or video frames.
+- **1:1 Face Verification:** Compares two facial images to assess whether they belong to the same person.
+- **1:N Face Identification:** Searches a facial database for potential matches.
+- **Face Matching:** Calculates a facial similarity score between facial images.
 - **Face Embedding Extraction:** Generates numerical facial representations for biometric comparison and matching.
 
 ### 2. Face Liveness Detection
 
-AI-powered face liveness detection designed to distinguish genuine human faces from presentation attacks and spoofing attempts.
+Face liveness analysis designed to help distinguish genuine users from presentation attacks.
 
-- **Live Face Detection:** Determines whether a real person is present in front of the camera.
-- **Photo Attack Detection:** Helps detect attempts using printed photographs.
-- **Screen Replay Detection:** Helps identify face presentation attacks using digital screens.
-- **Spoofing Detection:** Provides an additional security layer against common facial presentation attacks.
-- **Liveness Score:** Generates a confidence score to support configurable liveness decision thresholds.
+- **Live Face Detection:** Analyzes whether a face appears to come from a live person.
+- **Photo Attack Detection:** Helps detect presentation attempts using printed photographs.
+- **Screen Replay Detection:** Helps identify presentation attempts using images or video displayed on a screen.
+- **Spoofing Detection:** Adds a security layer against supported facial presentation attacks.
+- **Liveness Score:** Provides a score that can be used with an application-defined decision threshold.
 
 ### 3. Face Attribute Analysis
 
-Extracts facial characteristics and visual attributes to support intelligent facial analysis applications.
+Facial attribute and image analysis for supported downstream application use cases.
 
 - **Age Estimation:** Estimates the apparent age of a detected face.
-- **Gender Classification:** Predicts gender presentation based on facial appearance.
+- **Gender Classification:** Predicts gender presentation from facial appearance.
 - **Emotion Recognition:** Analyzes facial expressions and estimates emotional states.
 - **Face Quality Assessment:** Evaluates facial image quality for biometric processing.
-- **Facial Feature Analysis:** Extracts relevant facial characteristics for downstream applications.
+- **Facial Feature Analysis:** Extracts supported facial characteristics for downstream applications.
+
+> **Note:** The availability and performance of individual capabilities depend on the SDK version, model, input quality, and configuration. Validate each capability in your target environment before relying on it in production.
 
 ## One SDK. Three Powerful Technologies.
 
-Bring Face Recognition, Face Liveness Detection, and Face Attribute Analysis together with **All-in-One Face SDK** — a unified facial biometric toolkit for building the next generation of AI-powered identity and authentication applications.
+Bring Face Recognition, Face Liveness Detection, and Face Attribute Analysis together with MiniAiLive All-in-One Face SDK — a unified facial biometric toolkit for Android applications.
 
-### System requirements
+## System requirements
 
 | Item | Minimum | Recommended |
-| ---- | ------- | ----------- |
+| --- | --- | --- |
 | Android | `minSdk 24` (Android 7.0) | Android 10 or newer |
 | ABI | `arm64-v8a` or `armeabi-v7a` | `arm64-v8a` |
 | RAM | 4 GB | 6 GB or more |
-| CPU | 4+ cores | Mid-range SoC from ~2019 or newer |
-| Camera | Front camera | 1080p, autofocus |
-| Device | Physical device | Same; the emulator is not for camera work |
+| CPU | 4 or more cores | Mid-range SoC from approximately 2019 or newer |
+| Camera | Front-facing camera | 1080p camera with autofocus |
+| Device | Physical Android device | Physical Android device |
 
-## Get the library (`facerecognitionsdk.aar`)
+**Note:** The Android emulator is not recommended for camera-based testing. Actual performance depends on the device, camera, operating-system version, and workload.
 
-`libs/facerecognitionsdk.aar` is empty on GitHub because the binary is too large. Gradle fails fast when the file is missing.
+## Get the SDK library (`facerecognitionsdk.aar`)
 
-**Download [Lastest Full Code SDK(Recommend)](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=drive_link)**
+The `libs/facerecognitionsdk.aar` file is not included in this GitHub repository because the binary is too large. Download the full SDK package and place the AAR in the project's `libs` directory.
 
-Put the file **here** — not in a nested folder:
+**[Download the Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=drive_link)**
+
+The expected project structure is:
 
 ```text
 Android-FaceRecognition/
@@ -74,9 +85,11 @@ Android-FaceRecognition/
     └── facerecognitionsdk.aar
 ```
 
-Use this packaged AAR. The five face models (detection, landmarks, attributes, recognition, liveness) are embedded in its assets. Android does not use the server deepfake pack.
+Place `facerecognitionsdk.aar` directly inside `libs/` — do not put it in a nested directory.
 
-### Screenshots
+According to the SDK package structure, the five face models (detection, landmarks, attributes, recognition, and liveness) are embedded in the AAR's assets. The Android package does not use the server deepfake model pack.
+
+## Screenshots
 
 <div align="center">
   <table>
@@ -105,30 +118,40 @@ Use this packaged AAR. The five face models (detection, landmarks, attributes, r
   </table>
 </div>
 
-## SDK License
+## SDK license
 
-The demo runs as it is: a MiniAiLive key for `com.miniai.recognition.test` is already in the code. Licenses are **offline** — once activated, nothing phones home — and each one is bound to your `applicationId`, so your own app needs its own key.
+The demo project includes a MiniAiLive license key configured for the `com.miniai.recognition.test` application ID.
 
-### Set your SDK license
+Licenses are **offline**: after activation, the SDK does not need to contact a licensing server. Each license is bound to its designated `applicationId`, so an application using a different ID needs its own license key.
 
-| What | File | What to find |
-| ---- | ---- | ------------ |
-| The key itself | [`BuiltInLicense.kt`](app/src/main/java/com/miniai/recognition/test/BuiltInLicense.kt) | `const val KEY` |
-| The id it is bound to | [`app/build.gradle`](app/build.gradle) | `applicationId` |
+### Configure your SDK license
 
-Find this, and put your key in place of the demo one:
+| Item | File | What to update |
+| --- | --- | --- |
+| License key | [`BuiltInLicense.kt`](app/src/main/java/com/miniai/recognition/test/BuiltInLicense.kt) | `const val KEY` |
+| Application ID | [`app/build.gradle`](app/build.gradle) | `applicationId` |
+
+In `BuiltInLicense.kt`, replace the demo key with the license key issued for your application:
 
 ```kotlin
 const val KEY =
-    "MAI1.TUFJMQEAAgAgrj1bxwL8LAf9AswsAgAA+7C....."
+    "YOUR_APPLICATION_LICENSE_KEY"
 ```
 
-Rebuild and run. The Settings tab shows the license state, and the engine reports `NOT_ACTIVATED`, `LICENSE_INVALID` or `LICENSE_EXPIRED` when a key does not fit the app.
+Make sure the `applicationId` in `app/build.gradle` matches the application ID associated with your license. Then rebuild and run the application.
 
-### How to get a key
+The Settings tab displays the license state. The engine may report statuses such as `NOT_ACTIVATED`, `LICENSE_INVALID`, or `LICENSE_EXPIRED` when the license is missing, invalid, or expired.
 
-[Contact us](wa.me/+19162702374) with the id you will ship. 
+### Request a license
 
+To request a license for your application, contact us and provide the exact `applicationId` you plan to use in your release.
 
 ## Contact
 
+For SDK downloads, licensing, technical questions, integration support, or business inquiries, contact the MiniAiLive team:
+
+- **Email:** `YOUR_SUPPORT_EMAIL@example.com` *(replace with your official support email)*
+- **WhatsApp:** [+1 916-270-2374](https://wa.me/19162702374)
+- **Telegram:** [YOUR_TELEGRAM_USERNAME_OR_LINK](https://t.me/YOUR_TELEGRAM_USERNAME)
+
+Please include your application ID, Android version, device model, SDK version, and a brief description of the issue when requesting technical support. Do not send license keys or other secrets in public GitHub issues.
