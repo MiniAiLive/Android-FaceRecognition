@@ -20,7 +20,7 @@ Feel free to use our MiniAI Face Recognition Android SDK."
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="https://github.com/user-attachments/assets/ee02e695-b984-4b52-b0e8-9e86b4da060c" alt="MiniAiLive Face screenshot 1" width="100%" />
+        <img src="https://github.com/user-attachments/assets/d9310342-3e10-471a-b40b-0bd9458562c7" alt="MiniAiLive Face screenshot 1" width="100%" />
       </td>
       <td align="center" width="33%">
         <img src="https://github.com/user-attachments/assets/1f26d64d-c00b-4fda-9a90-b7bf3c5b58a8" alt="MiniAiLive Face screenshot 2" width="100%" />
