@@ -78,22 +78,37 @@ Use this packaged AAR. The five face models (detection, landmarks, attributes, r
 
 ### Screenshots
 
-<p align="center">
-<img src="<img width="1080" height="2340" alt="Screenshot_20261221_204029_MiniAiLive Face" src="https://github.com/user-attachments/assets/ea80ef1a-5522-427c-9d7a-5bf9082daa88" />
-" width="240" alt="Face Recognition — live 1:N identification with liveness"/>
-&nbsp;
-<img src="<img width="1080" height="2340" alt="Screenshot_20261221_204525_MiniAiLive Face" src="https://github.com/user-attachments/assets/291be222-33c3-400a-b6c4-226232de0a9f" />
-" width="240" alt="Face Recognition — enroll people with the guided capture coach"/>
-&nbsp;
-<img src="<img width="1080" height="2340" alt="Screenshot_20261221_204613_MiniAiLive Face" src="https://github.com/user-attachments/assets/e41dc7c3-4498-4cd9-9e53-43e3ffbf19ca" />
-" width="240" alt="Face Recognition — face attributes, quality and landmarks from a photo"/>
-</p>
-
-<p align="center">
-<img src="" width="240" alt="Face Recognition — passive liveness check on the camera feed"/>
-&nbsp;
-<img src="" width="240" alt="Settings"/>
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="<img width="1080" height="2340" alt="Screenshot_20261221_204029_MiniAiLive Face" src="https://github.com/user-attachments/assets/94dbfaeb-f645-4fa4-a44e-fbf7bdf6f030" />
+" alt="MiniAiLive FaceSDK Main UI" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="<img width="1080" height="2340" alt="Screenshot_20261221_204525_MiniAiLive Face" src="https://github.com/user-attachments/assets/0ada23d1-9cb7-48a3-b05d-f5abf24bd4d2" />
+" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="<img width="1080" height="2340" alt="Screenshot_20261221_204613_MiniAiLive Face" src="https://github.com/user-attachments/assets/c00e9ab5-9d99-473f-9ca8-c42a804b7e0b" />
+" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img src="<img width="1080" height="2340" alt="Screenshot_20261221_204700_MiniAiLive Face" src="https://github.com/user-attachments/assets/9cefebfa-ea57-4fb3-8240-bd4d1e1f6169" />
+" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="<img width="852" height="1846" alt="Liveness Check with Live Person Result" src="https://github.com/user-attachments/assets/1bcc9182-439e-468f-8fa5-24fee7f4a5e1" />
+" width="100%" />
+      </td>
+      <td align="center" width="33%">
+        <img src="<img width="1080" height="2340" alt="Screenshot_20261221_204718_MiniAiLive Face" src="https://github.com/user-attachments/assets/c6be007c-bbb7-42ac-8123-3e7c2a64fe58" />" alt="Settings" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 ## SDK License
 
