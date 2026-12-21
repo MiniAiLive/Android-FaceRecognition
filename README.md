@@ -5,7 +5,7 @@
 ## Quick start
 
 - [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=drive_link).
-- [ ] Download the [Latest APK demo](https://drive.google.com/file/d/1HJw45X0aVMrEmvuD83EXqevyD3yM1UkU/view?usp=drive_link).
+- [ ] Download the [Latest APK demo](https://drive.google.com/file/d/1HJw45X0aVMrEmvuD83EXqevyD3yM1UkU/view?usp=sharing).
 - [ ] Open the project in Android Studio.
 - [ ] Connect a **physical Android device**, then build and run the `:app` configuration.
 - [ ] The demo includes a license key for the `com.miniai.recognition.test` application ID. Contact us to request a license for your own `applicationId`.
