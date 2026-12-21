@@ -148,7 +148,7 @@ To request a license for your application, contact us and provide the exact `app
 
 For SDK downloads, licensing, technical questions, integration support, or business inquiries, contact the MiniAiLive team:
 
-- **Email:** `YOUR_SUPPORT_EMAIL@example.com` *(replace with your official support email)*
+- **Email:** `info@miniai.live`
 - **WhatsApp:** [+1 916-270-2374](https://wa.me/19162702374)
 - **Telegram:** [Support](https://t.me/assam38)
 
